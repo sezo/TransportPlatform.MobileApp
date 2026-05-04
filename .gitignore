@@ -1,0 +1,5 @@
+android/local.properties
+android/app/src/main/java/
+ios/Flutter/
+ios/Runner/GeneratedPluginRegistrant.h
+ios/Runner/GeneratedPluginRegistrant.m
